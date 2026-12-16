@@ -1,0 +1,7 @@
+# Streamlit app. TensorFlow must match the version that trained the model
+# (see "tensorflow_version" in app/models/app_config.json).
+tensorflow==2.21.0
+streamlit==1.68.0
+numpy==2.5.5
+pillow==13.0.0
+matplotlib==3.11.2
