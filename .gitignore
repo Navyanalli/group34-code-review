@@ -1,0 +1,36 @@
+# Data: X-ray images are never committed
+data/
+pneumonia_data/
+mendeley_images/
+polcovid_images/
+sample_images/
+*.dcm
+
+# Trained models and notebook exports
+models/
+*.keras
+*.h5
+*.zip
+*.rar
+pneumonia_app_files/
+
+# Credentials
+.env
+.env.*
+.synapseConfig
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
